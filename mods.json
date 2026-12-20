@@ -1,0 +1,81 @@
+{
+  "name": "SphericalSH",
+  "version": "1.0.0",
+  "buttonLabel": "SSH",
+  "description": "Runtime mod menu for Spherical Monke (resets on page refresh).",
+  "mods": [
+    {
+      "id": "speedBoost",
+      "label": "Speed Boost",
+      "desc": "2.2x movement speed"
+    },
+    {
+      "id": "superSpeed",
+      "label": "Super Speed",
+      "desc": "3.8x extreme speed"
+    },
+    {
+      "id": "noGravity",
+      "label": "No Gravity",
+      "desc": "Zero gravity float"
+    },
+    {
+      "id": "moonGravity",
+      "label": "Moon Gravity",
+      "desc": "Low 0.28x moon gravity"
+    },
+    {
+      "id": "reverseGravity",
+      "label": "Reverse Gravity",
+      "desc": "Fall upward (-0.35x)"
+    },
+    {
+      "id": "superJump",
+      "label": "Super Jump",
+      "desc": "1.9x massive wall & floor launches"
+    },
+    {
+      "id": "flyMode",
+      "label": "Fly Mode",
+      "desc": "Fly freely toward your hand"
+    },
+    {
+      "id": "noClip",
+      "label": "NoClip",
+      "desc": "Phase through walls and floors"
+    },
+    {
+      "id": "rainbowColor",
+      "label": "Rainbow Color",
+      "desc": "Live animated rainbow fur"
+    },
+    {
+      "id": "sparkleAura",
+      "label": "Sparkle Aura",
+      "desc": "Continuous glowing particle burst"
+    },
+    {
+      "id": "hideArms",
+      "label": "Hide Arms",
+      "desc": "Toggle arm visibility"
+    },
+    {
+      "id": "trippyFilter",
+      "label": "Neon Vision",
+      "desc": "Vivid saturated screen filter"
+    }
+  ],
+  "maps": [
+    "forest",
+    "treehouse",
+    "mall",
+    "hws",
+    "canyons",
+    "mountains",
+    "grasslands",
+    "beach",
+    "secret",
+    "bunker",
+    "ranked"
+  ]
+}
